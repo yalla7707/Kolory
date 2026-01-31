@@ -1,0 +1,75 @@
+
+        table, td{
+            border-width: 2px;
+            border-color: gray;
+            border-style: solid;
+            text-align: center;
+        }
+        table{
+            margin: 30px;
+            width: 500px;
+            height: 500px;
+            font-size: 20px;
+        }
+        table{
+            border-collapse: separate;
+        }
+        .silver{
+            background-color: #C0C0C0;
+        }
+        .gray{
+            background-color: #808080;
+            border-bottom: none;
+        }
+        .maroon{
+            background-color: #800000;
+        }
+        .green{
+            background-color: #008000;
+        }
+        .white{
+            background-color: #FFFFFF;
+            border-right: none;
+        }
+        .black{
+            background-color: #000000;
+            border-width: 3px;
+            border-color: rgb(136, 255, 0);
+            border-style: solid;
+        }
+        .red{
+            background-color: #FF0000;
+        }
+        .lime{
+            background-color: #00FF00;
+        }
+        .navy{
+            background-color: #000080;
+        }
+        .purple{
+            background-color: #800080;
+        }
+        .olive{
+            background-color: #808000;
+        }
+        .teal{
+            background-color: #008080;
+        }
+        .blue{
+            background-color: #0000FF;
+        }
+        .magenta{
+            background-color: #FF00FF;
+        }
+        .yellow{
+            background-color: #FFFF00;
+        }
+        .cyan{
+            background-color: #00FFFF;
+        }
+        .tekst1{
+            color:black;
+        }
+        .tekst2{
+            color:white;
+        }
